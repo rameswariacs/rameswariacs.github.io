@@ -12,10 +12,10 @@ SHOW_GITHUB = False
 # ---------------------------------------------------------------
 # EDIT THESE FOUR LINES when you refresh your publication metrics,
 # then re-run:  python3 build_site.py
-CITATIONS     = "1,200"
+CITATIONS     = "1,214"
 H_INDEX       = "19"
-FIRST_AUTHOR  = "17"
-CORRESPONDING_AUTHOR = "7"
+FIRST_AUTHOR  = "18"
+CORRESPONDING_AUTHOR = "8"
 # ---------------------------------------------------------------
 # ---------------------------------------------------------------
 
