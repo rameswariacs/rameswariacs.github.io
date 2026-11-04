@@ -48,6 +48,7 @@ def render_pub(text):
     return out
 
 PUB_THUMBS = {
+    '10.1021/acs.jcim.6c02583': 'images/featured/jcim-radical-dimers-ml.png',
     '10.1021/jacs.4c10064': 'images/featured/jacs-topological.jpg',
     '10.1021/jacs.3c14065': 'images/featured/jacs-perylene.jpg',
     '10.1039/d5sc00639b': 'images/featured/quinonoid-radial.jpeg',
@@ -107,7 +108,7 @@ THEMES = [
       "Test-set R² = 0.94–0.98; 0.82–0.92 on held-out geometry clusters",
       "500-fold Y-randomization and system-mean baseline controls",
       "Data and code released openly on Zenodo",
-      "ChemRxiv preprint; under revision at J. Chem. Inf. Model., 2026"]),
+      "J. Chem. Inf. Model. 2026 — Published online November 4, 2026"]),
     ("Mapping π–σ bonding landscapes in radical dimers",
      "Pancake-bonded π-dimers can compete with σ-bonded alternatives, but the structural pathways connecting them are "
      "poorly characterized. Combining conformational sampling, supervised classification, and intrinsic reaction "
@@ -697,17 +698,17 @@ HTML = f"""<!DOCTYPE html>
 <section id="latest-work"><div class="wrap">
   <h2>Latest work</h2>
   <article class="latest-paper" id="latest-publication">
-    <a class="latest-figure" href="https://doi.org/10.26434/chemrxiv.15006941/v1" target="_blank" rel="noopener">
-      <img src="images/latest/chemrxiv-preprint-first-page.jpg" alt="First page of the ChemRxiv preprint, showing the title, authors, abstract, and preprint notice" decoding="async">
+    <a class="latest-figure" href="https://doi.org/10.1021/acs.jcim.6c02583" target="_blank" rel="noopener">
+      <img src="images/featured/jcim-radical-dimers-ml.png" alt="Machine-learning workflow linking pi-stacked radical-dimer structures to predicted electronic properties" decoding="async">
     </a>
     <div class="latest-body">
-      <div class="latest-kicker">ChemRxiv preprint &middot; 2026 &middot; Under revision at JCIM</div>
+      <div class="latest-kicker">J. Chem. Inf. Model. &middot; 2026 &middot; Published online November 4, 2026</div>
       <h3 class="latest-title">How Molecular Packing Controls Electronic Structure in &pi;-Stacked Radical Dimers: A DFT and Descriptor-Based Machine-Learning Study</h3>
       <p class="latest-authors"><span class="me">Rameswar Bhattacharjee*</span>; Hans Lischka; Miklos Kertesz*</p>
       <span class="latest-badge">First &amp; corresponding author</span>
       <p class="latest-summary">Interpretable Extra Trees and neural-network models connect molecular packing to four electronic properties across 2,582 configurations of five radical-dimer families, achieving test-set R&sup2; values of 0.94&ndash;0.98 with rigorous geometry-clustered and Y-randomization validation.</p>
       <div class="latest-actions">
-        <a href="https://doi.org/10.26434/chemrxiv.15006941/v1" target="_blank" rel="noopener">Read the preprint</a>
+        <a href="https://doi.org/10.1021/acs.jcim.6c02583" target="_blank" rel="noopener">Read the article</a>
         <a href="https://doi.org/10.5281/zenodo.21712041" target="_blank" rel="noopener">Data &amp; code</a>
       </div>
     </div>
@@ -775,8 +776,17 @@ HTML = f"""<!DOCTYPE html>
 
 
   <h3 style="font-size:18px;margin:30px 0 8px">Featured publications</h3>
-  <p class="featured-intro">Six representative papers spanning topological &pi;-conjugated materials and non-classical pancake bonding. Each image is drawn from the article's graphical or supporting artwork.</p>
+  <p class="featured-intro">Seven representative papers spanning machine learning, topological &pi;-conjugated materials, and non-classical pancake bonding. Each image is drawn from the article's graphical or supporting artwork.</p>
   <div class="featured-grid">
+    <article class="featured-paper">
+      <a class="featured-figure" href="https://doi.org/10.1021/acs.jcim.6c02583" target="_blank" rel="noopener"><img src="images/featured/jcim-radical-dimers-ml.png" alt="Machine-learning workflow for predicting electronic properties of pi-stacked radical dimers" loading="lazy" decoding="async"></a>
+      <div class="featured-body">
+        <div class="featured-journal">J. Chem. Inf. Model. &middot; 2026</div>
+        <h3 class="featured-title">How Molecular Packing Controls Electronic Structure in &pi;-Stacked Radical Dimers: A DFT and Descriptor-Based Machine-Learning Study</h3>
+        <p class="featured-summary">Interpretable structural descriptors connect radical-dimer packing to four DFT-level electronic properties across 2,582 configurations.</p>
+        <a class="doi featured-doi" href="https://doi.org/10.1021/acs.jcim.6c02583" target="_blank" rel="noopener">10.1021/acs.jcim.6c02583</a>
+      </div>
+    </article>
     <article class="featured-paper">
       <a class="featured-figure" href="https://doi.org/10.1021/jacs.4c10064" target="_blank" rel="noopener"><img src="images/featured/jacs-topological.jpg" alt="Orbital transition in a strained pi-conjugated polymer" loading="lazy" decoding="async"></a>
       <div class="featured-body">
@@ -835,13 +845,6 @@ HTML = f"""<!DOCTYPE html>
 
   <h3 style="font-size:16px;margin:26px 0 6px">Under review &amp; in preparation</h3>
   <ol class="pubs">
-  <li class="pub"><span class="pubnum">&mdash;</span><div>
-    <div class="pub-text"><span class="me">Bhattacharjee, R.*</span>; Lischka, H.; Kertesz, M.* How Molecular Packing
-    Controls Electronic Structure in &pi;-Stacked Radical Dimers: A DFT and Descriptor-Based Machine-Learning Study.
-    <em>Under revision at the Journal of Chemical Information and Modeling</em>, 2026.</div>
-    <a class="doi" href="https://doi.org/10.26434/chemrxiv.15006941/v1" target="_blank" rel="noopener">Preprint: 10.26434/chemrxiv.15006941/v1</a><br>
-    <a class="doi" href="https://doi.org/10.5281/zenodo.21712041" target="_blank" rel="noopener">Data &amp; code: 10.5281/zenodo.21712041</a>
-  </div></li>
   <li class="pub"><span class="pubnum">&mdash;</span><div>
     <div class="pub-text"><span class="me">Bhattacharjee, R.*</span>; Lischka, H.; Kertesz, M.* Mapping the &pi;&ndash;&sigma;
     Bonding Landscape in a Pancake-Bonded Radical Dimer via Data-Driven and Chemistry-Guided Analysis.
