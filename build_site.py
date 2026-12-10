@@ -12,7 +12,7 @@ SHOW_GITHUB = False
 # ---------------------------------------------------------------
 # EDIT THESE FOUR LINES when you refresh your publication metrics,
 # then re-run:  python3 build_site.py
-CITATIONS     = "1,214"
+CITATIONS     = "1,222"
 H_INDEX       = "19"
 FIRST_AUTHOR  = "18"
 CORRESPONDING_AUTHOR = "8"
@@ -143,6 +143,7 @@ github_link = (
 )
 
 JOURNAL_COVERS = [
+    ('Journal of Chemical Information and Modeling', 'jcim-2026-66-22.jpg'),
     ('Journal of the American Chemical Society', 'jacs.jpg'),
     ('Angewandte Chemie', 'angewandte-chemie.jpg'),
     ('Chemical Science', 'chemical-science.jpg'),
@@ -166,8 +167,9 @@ def available(covers):
     return [(name, filename) for name, filename in covers if (cover_dir / filename).is_file()]
 
 featured_covers = available(FEATURED_COVERS)
-main_covers = available(JOURNAL_COVERS)
-more_covers = available(MORE_COVERS)
+main_journals = available(JOURNAL_COVERS)
+main_covers = main_journals[:6]
+more_covers = main_journals[6:] + available(MORE_COVERS)
 
 def cover_card(name, filename, featured=False):
     note = '<span class="cover-feature-note">My article featured on the cover</span>' if featured else ''
@@ -702,7 +704,7 @@ HTML = f"""<!DOCTYPE html>
       <img src="images/featured/jcim-radical-dimers-ml.png" alt="Machine-learning workflow linking pi-stacked radical-dimer structures to predicted electronic properties" decoding="async">
     </a>
     <div class="latest-body">
-      <div class="latest-kicker">J. Chem. Inf. Model. &middot; 2026 &middot; Published online November 4, 2026</div>
+      <div class="latest-kicker">J. Chem. Inf. Model. &middot; 2026, 66 (22), 14670&ndash;14682</div>
       <h3 class="latest-title">How Molecular Packing Controls Electronic Structure in &pi;-Stacked Radical Dimers: A DFT and Descriptor-Based Machine-Learning Study</h3>
       <p class="latest-authors"><span class="me">Rameswar Bhattacharjee*</span>; Hans Lischka; Miklos Kertesz*</p>
       <span class="latest-badge">First &amp; corresponding author</span>
@@ -781,7 +783,7 @@ HTML = f"""<!DOCTYPE html>
     <article class="featured-paper">
       <a class="featured-figure" href="https://doi.org/10.1021/acs.jcim.6c02583" target="_blank" rel="noopener"><img src="images/featured/jcim-radical-dimers-ml.png" alt="Machine-learning workflow for predicting electronic properties of pi-stacked radical dimers" loading="lazy" decoding="async"></a>
       <div class="featured-body">
-        <div class="featured-journal">J. Chem. Inf. Model. &middot; 2026</div>
+        <div class="featured-journal">J. Chem. Inf. Model. &middot; 2026, 66 (22), 14670&ndash;14682</div>
         <h3 class="featured-title">How Molecular Packing Controls Electronic Structure in &pi;-Stacked Radical Dimers: A DFT and Descriptor-Based Machine-Learning Study</h3>
         <p class="featured-summary">Interpretable structural descriptors connect radical-dimer packing to four DFT-level electronic properties across 2,582 configurations.</p>
         <a class="doi featured-doi" href="https://doi.org/10.1021/acs.jcim.6c02583" target="_blank" rel="noopener">10.1021/acs.jcim.6c02583</a>
