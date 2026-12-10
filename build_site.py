@@ -682,6 +682,7 @@ HTML = f"""<!DOCTYPE html>
       <a href="https://www.linkedin.com/in/rameswar-bhattacharjee-057249204/" target="_blank" rel="noopener">LinkedIn</a>
       {github_link}
       <a href="CV_Rameswar_Bhattacharjee.pdf">Curriculum Vitae</a>
+      <a href="Rameswar_Bhattacharjee_Resume.pdf">Resume</a>
     </div>
   </div>
 </div></div>
