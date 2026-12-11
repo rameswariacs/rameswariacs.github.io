@@ -996,10 +996,20 @@ def interior_page(filename, title, subtitle, content):
         + interior_nav(current) + '\n' + banner + '\n' + content + '\n' + footer_markup
     )
 
+research_support = """<section id="research-support"><div class="wrap">
+  <h2>Research Support</h2>
+  <article class="card">
+    <h3>ACCESS Explore allocation</h3>
+    <p>Principal Investigator &middot; December 2026&ndash;December 2027</p>
+    <p>Awarded 200,000 ACCESS credits for high-throughput quantum chemistry and machine-learning prediction
+    of electronic properties of stacked polycyclic aromatic hydrocarbon radical cations.</p>
+  </article>
+</div></section>"""
+
 research_page = interior_page(
     'research.html', 'Research',
     'Electronic structure, radical π-stacking, conjugated materials, and machine learning.',
-    section_markup(HTML, 'research')
+    section_markup(HTML, 'research') + '\n' + research_support
 )
 code_page = interior_page(
     'code-data.html', 'Code & Data',
